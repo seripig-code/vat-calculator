@@ -1,0 +1,181 @@
+/* ===================== 헤더 ===================== */
+.site-header {
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-card);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  height: 56px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--color-text-primary);
+  margin-right: auto;
+}
+
+.brand__mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.site-nav {
+  display: none;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.site-nav__item {
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: var(--radius-alert);
+  color: var(--color-text-muted);
+}
+
+.site-nav__item.is-active {
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+  font-weight: 600;
+}
+
+.site-nav__item.is-soon { opacity: 0.5; cursor: default; }
+
+@media (min-width: 720px) {
+  .site-nav { display: flex; }
+}
+
+/* ===================== 메인 계산기 섹션 ===================== */
+.calc-hero {
+  padding: var(--space-6) 0 var(--space-4);
+  text-align: center;
+}
+
+.calc-hero__lede {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  margin-bottom: var(--space-5);
+}
+
+.calc-panel {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3);
+  text-align: left;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+@media (min-width: 860px) {
+  .calc-panel {
+    grid-template-columns: 1fr 1fr;
+    max-width: 920px;
+    align-items: start;
+    gap: var(--space-4);
+  }
+}
+
+.calc-panel__input,
+.calc-panel__result {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-4);
+}
+
+.calc-panel__result {
+  background: var(--color-card-alt);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.detail-toggle {
+  max-width: 480px;
+  margin: var(--space-4) auto 0;
+}
+
+@media (min-width: 860px) {
+  .detail-toggle { max-width: 920px; }
+}
+
+/* ===================== 광고 슬롯 ===================== */
+.ad-slot {
+  max-width: 900px;
+  margin: var(--space-6) auto;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-alert);
+  color: var(--color-text-muted);
+  font-size: 0.78rem;
+}
+
+/* ===================== 최근 계산 기록 ===================== */
+.calc-history { padding: var(--space-5) 0 var(--space-2); }
+
+/* ===================== 콘텐츠 가이드 ===================== */
+.content-guide { padding: var(--space-6) 0 var(--space-2); }
+
+.example-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3);
+  margin: var(--space-4) 0;
+}
+
+@media (min-width: 640px) {
+  .example-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ===================== FAQ ===================== */
+.content-faq { padding: var(--space-4) 0 var(--space-6); }
+
+/* ===================== 관련 계산기 ===================== */
+.related-calc {
+  padding: var(--space-4) 0 var(--space-7);
+  border-top: 1px solid var(--color-border);
+}
+
+/* ===================== 푸터 ===================== */
+.site-footer {
+  border-top: 1px solid var(--color-border);
+  padding: var(--space-5) 0 var(--space-6);
+}
+
+.site-footer__links {
+  display: flex;
+  gap: var(--space-3);
+  font-size: 0.85rem;
+  margin-bottom: var(--space-2);
+}
+
+.site-footer__copy {
+  font-size: var(--fs-caption);
+  color: var(--color-text-muted);
+  margin: 0;
+  line-height: 1.6;
+}
