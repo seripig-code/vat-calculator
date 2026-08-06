@@ -85,6 +85,15 @@
   margin: 0 auto;
 }
 
+@media (min-width: 370px) {
+  .calc-panel {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 920px;
+    align-items: start;
+    gap: var(--space-4);
+  }
+}
+
 @media (min-width: 860px) {
   .calc-panel {
     grid-template-columns: 1fr 1fr;
