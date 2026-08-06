@@ -82,21 +82,30 @@
   gap: var(--space-3);
   text-align: left;
   max-width: 480px;
+  width: 100%;
   margin: 0 auto;
-}
-
-@media (max-width: 370px) {
-  .calc-panel {
-    grid-template-columns: minmax(0, 1fr);
-  }
+  min-width: 0;
 }
 
 @media (min-width: 860px) {
   .calc-panel {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     max-width: 920px;
     align-items: start;
     gap: var(--space-4);
+  }
+}
+
+/* 375px 이상 화면에서 계산기 영역이 뷰포트를 넘지 않도록 강제 제한 */
+@media (min-width: 375px) {
+  .calc-panel,
+  .calc-panel__input,
+  .calc-panel__result,
+  .calc-tab,
+  .calc-tab__btn,
+  .calc-field__control {
+    max-width: 100%;
+    box-sizing: border-box;
   }
 }
 
@@ -107,6 +116,7 @@
   border-radius: var(--radius-card);
   box-shadow: var(--shadow-card);
   padding: var(--space-4);
+  min-width: 0;
 }
 
 .calc-panel__result {
